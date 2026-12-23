@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
+# Adapted for linuxPro with example host and username values.
+# The alias is the name you type after "ssh". Replace HostName and User with
+# the details from your server or cluster administrator.
+Host research-cluster
+    HostName cluster.example.org
+    User your-username
+    ServerAliveInterval 60
+    ServerAliveCountMax 3

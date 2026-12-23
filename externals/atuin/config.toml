@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: GPL-3.0-only
+
+# Ctrl+R opens Atuin. Keep the normal Bash behavior for the Up arrow.
+bind_ctrl_r = true
+bind_up_arrow = false
+
+# Insert a selected command for review instead of executing it immediately.
+enter_accept = false
+
+# Start with history from every directory; Ctrl+R cycles filter modes.
+filter_mode = "global"
+search_mode = "fuzzy"
+
+# Keep the interface compact.
+style = "compact"
+show_preview = true
+
