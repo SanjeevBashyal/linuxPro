@@ -1,2 +1,7 @@
-Switcher
+Switcher 
+- Type Super + W for searching the windows
+
+
+
 Just Perfection
+- To hide the top bar
